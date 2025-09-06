@@ -52,7 +52,8 @@ En este proyecto seguimos la guía PEP8 y las buenas prácticas de Django: el c�
 
 # Diagrama de arquitectura
 
-<img width="295" height="365" alt="image" src="https://github.com/user-attachments/assets/e22d0fdf-058d-45b0-b149-cffe680146cb" />
+<img width="2210" height="3840" alt="Untitled diagram _ Mermaid Chart-2025-09-06-035440" src="https://github.com/user-attachments/assets/ba2415ac-e858-4ff3-9f29-42df9de970bd" />
+
 
 # Modelo verbal
 
